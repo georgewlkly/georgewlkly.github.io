@@ -39,6 +39,6 @@ Third, move some of the evaluation back into conversation. Commissioning discuss
 
 Fourth, invest intentionally in the pipeline. If the gravitational pull is towards “writers we already know and trust,” then publishers who care about renewal and diversity may need to counterbalance that pull with mentoring, development programmes or other structures that allow trust to be built incrementally rather than assumed wholesale.
 
-Of course, none of this is cheap. It is time-consuming editorial labour [at a moment when editors and publishers are already under revenue and cost pressures](https://www.georgewalkley.com/IPG-Spring-Conference-2026/). But it is labour that protects both quality and plurality. The open question is whether AI narrows trust networks&#8212or forces us to build them more deliberately. 
+Of course, none of this is cheap. It is time-consuming editorial labour [at a moment when editors and publishers are already under revenue and cost pressures](https://www.georgewalkley.com/IPG-Spring-Conference-2026/). But it is labour that protects both quality and plurality. The open question is whether AI narrows trust networks&#8212;or forces us to build them more deliberately. 
 
 I would be genuinely curious to know how others are responding to this. 
