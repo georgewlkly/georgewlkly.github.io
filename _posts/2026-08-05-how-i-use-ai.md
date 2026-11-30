@@ -18,7 +18,7 @@ My book follows a similar pattern, albeit on a different scale. The ideas, argum
 
 ## My Website  
 
-Website content is developed in the same way as newsletters. The structure and appearance of the website were redeveloped using Claude Code. I also use Claude to implement consistent metadata across the site to improve SEO/GEO, and to access Google Analytics data in the same way as for newsletters.
+Website content is developed in the same way as newsletters. In the past, I've experimented with using ChatGPT and Claude to structure blog posts from verbal notes. The structure and appearance of the website were redeveloped using Claude Code. I also use Claude to implement consistent metadata across the site to improve SEO/GEO, and to access Google Analytics data in the same way as for newsletters.
 
 ## Client Work
 
