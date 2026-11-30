@@ -8,7 +8,7 @@ Maybe there will be a quiet week for AI and publishing. If so, we haven't seen i
 
 [OpenAI has published a guide to identifying and scaling AI use cases][1]. It's a fantastically practical document that I'm surprised isn't being promoted more, and the underlying methodology works regardless of what AI model you're using. It's not publishing specific and needs a layer of industry experience for full utility—just as well for consultants like me—but I'll be using it as a conversation starter with all my clients.
 
-Accessibility expert Simon Mellins, whose podcast I recently appeared on, shared [this excellent case study on using AI to write alt text for images, and which models do it best][2]—something every publisher should be thinking about with EU Accessibility Act deadline next month.
+Accessibility expert Simon Mellins, whose podcast I recently appeared on, shared [this excellent case study on using AI to write alt text for images, and which models do it best][2]—something every publisher should be thinking about with the European Accessibility Act deadline next month.
 
 Amazon's latest AI innovation is [short audio summaries of product features and customer reviews. These are rolling out now on selected US store listings, presumably headed for wider use over time][3]. There seems to be little opportunity to directly shape those summaries, but publishers can influence the inputs to them through good product metadata and encouraging helpful customer reviews (e.g. through Vine)—hopefully areas you are already active in.
 

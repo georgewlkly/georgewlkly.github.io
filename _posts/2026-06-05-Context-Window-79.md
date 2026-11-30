@@ -6,9 +6,9 @@ tags: ["Artificial Intelligence", Newsletter, Publishing]
 ---
 There are two big themes this week: what new AI agents are making possible, and the need for a more nuanced discussion of AI's impact on authors and publishers. In particular, Matt Webb's first-person reflection on agents will resonate with any publisher shipping products internationally in 2026.
 
-​[HBR published its third annual survey of how AI is actually being used, compiled by Marc Zao-Sanders](https://hbr.org/2026/06/how-people-are-really-using-ai-in-2026). It's a must-read, with several strong themes around the limits of AI, the sorts of boundaries we need if we are to use it effectively, and the use of AI agents in the workplace. But the line that really stuck with me was on organisational impact:
+[HBR published its third annual survey of how AI is actually being used, compiled by Marc Zao-Sanders](https://hbr.org/2026/06/how-people-are-really-using-ai-in-2026). It's a must-read, with several strong themes around the limits of AI, the sorts of boundaries we need if we are to use it effectively, and the use of AI agents in the workplace. But the line that really stuck with me was on organisational impact:
 
-​"We see AI mostly being used to achieve modest, uncontroversial wins... and few [use cases] where business processes are being fundamentally rethought."​
+"We see AI mostly being used to achieve modest, uncontroversial wins... and few [use cases] where business processes are being fundamentally rethought."
 
 This chimes very strongly with my experience. It's worth remembering that a modest, uncontroversial win is still a win. [And enough of them can be really significant if there is a systematic approach to aggregating marginal gains](https://www.georgewalkley.com/AI-and-Marginal-Gains/).
 

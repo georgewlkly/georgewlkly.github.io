@@ -24,7 +24,7 @@ In the same interview, Cocks reflected on the huge ongoing success of collectibl
 
 If anyone wants a longer, thoughtful piece of reading for the weekend, a couple of great options. Two of OpenAI's economists published an essay called [The Future of the Firm](https://openai.com/index/the-future-of-the-firm/), hypothesising that AI comes into a company's org chart at one of three levels: beneath us (we all become managers of agents), beside us (we become its colleagues) or between us (as a coordinating layer between managers and workers). [I talk about the first scenario in my book](https://www.georgewalkley.com/books/the-intelligence-multiplier/), alongside some of the problems with governance and decisions if people are getting coordinated—let's be honest, managed—by AI...
 
-And for all round wisdom and perspective, science fiction writer Naomi Alderman's interview with Microsoft AI is worth five minutes of everyone's time. This is as good a mission statement for the next hundred of these newsletters as I can think of:
+And for all-round wisdom and perspective, science fiction writer Naomi Alderman's interview with Microsoft AI is worth five minutes of everyone's time. This is as good a mission statement for the next hundred of these newsletters as I can think of:
 
 > ["We find out by seeing how people actually use things, and we are still in the very early days."](https://humanistreview.ai/field-notes/we-are-always-looking-for-something-to-talk-back-to-us/)
 

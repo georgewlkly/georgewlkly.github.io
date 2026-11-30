@@ -26,7 +26,7 @@ When one AI company releases a feature, others generally follow quickly behind. 
 
 In other big tech developments, [Meta launched a new personal AI agent, Muse, which is designed to handle delegated tasks online][10]. This seems more for individual than business use, though in the same way WhatsApp has become a default professional messaging channel over time, I suspect it will bleed through into the workplace. [Whether it will be more welcome there than Meta's smart glasses is a key question][11].
 
-Apple refreshed its iPhone lineup this week, and while most of the focus has been on hardware, one of the more interesting announcements to me concerned media authenticity: [its new feature Apple Reference Image captures unalterable sensor data which can be used to prove a photograph was taken, rather than generated or retouched][12].
+Apple refreshed its iPhone line-up this week, and while most of the focus has been on hardware, one of the more interesting announcements to me concerned media authenticity: [its new feature Apple Reference Image captures unalterable sensor data which can be used to prove a photograph was taken, rather than generated or retouched][12].
 
 Finally this week, photos in a different context: [I've been thinking about metaphors for how we use AI for writing and strategy, and I've written a short essay for my website comparing prompts with digital/HDR photography][13]. I'm thinking aloud on this one and I'd welcome thoughts and feedback.
 

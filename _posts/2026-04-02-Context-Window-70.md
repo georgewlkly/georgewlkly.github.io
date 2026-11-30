@@ -28,7 +28,7 @@ With an early newsletter publication this week, I haven't had time to form a con
 
 A follow-up to last week's research data from HEPI on the use of AI in UK education: [the Lumina Foundation and Gallup released similar research on use of AI by college students in the US][13]. The studies are not directly comparable, but on a directional basis, suggest that AI is embedded in both systems but that usage may be slightly higher in the UK.
 
-I queried the accuracy of AI detectors last week in the aftermath of the Mia Ballard imbroglio. [Max Spero of Pangram, which had an outsized role in making story prominent, replied to my questions on AI detectors and neurodiversity][14]. I accept his point on absence of evidence, but essentially we seem to be working off anecdotal evidence in both directions.
+I queried the accuracy of AI detectors last week in the aftermath of the Mia Ballard imbroglio. [Max Spero of Pangram, which had an outsized role in making the story prominent, replied to my questions on AI detectors and neurodiversity][14]. I accept his point on absence of evidence, but essentially we seem to be working off anecdotal evidence in both directions.
 
 As a small, limited experiment, I curated and wrote this week's newsletter by hand as usual, adding one section which ChatGPT rewrote (see if you can guess which), and put it into Pangram: 100% human. Similarly, my blog post above was outlined by Claude from my original notes and then written by me: the result, 100% AI. Your mileage may vary, but these are very definitive figures for what seems at best a directional class of tool.
 

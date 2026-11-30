@@ -12,7 +12,7 @@ On that point about writing and authenticity, [MIT Press published a thoughtful 
 
 Books are clearly the focus of concern for many subscribers to this newsletter, but for another frame on questions of authenticity and authority, we can look at the web. [New research suggests over a third of new websites appear to use AI-generated or assisted content, that this is contributing to semantic homogenisation, but that there is no statistically significant evidence for accuracy dropping off][3]. I'd caveat that this relies on software detection, but the results are directionally very interesting. If the finding holds, the risk isn't that AI makes content wrong—it's that it makes it indistinguishable. For publishers, that shifts the competitive question from accuracy towards differentiation.
 
-[A new paper published by the AI Task Force of the academic journal Organisation Science analyses five years of submission data, showing that the rate of submission and the rate of AI usage in submissions and peer review have grown sharply][4]. Interestingly, the researchers associated high rates of AI submissions with institutions that are highly focused on publication activity and journal rankings as metrics.
+[A new paper published by the AI Task Force of the academic journal Organization Science analyses five years of submission data, showing that the rate of submission and the rate of AI usage in submissions and peer review have grown sharply][4]. Interestingly, the researchers associated high rates of AI submissions with institutions that are highly focused on publication activity and journal rankings as metrics.
 
 That "publish or perish" dynamic is well known in academia, but it's interesting to contrast it with, say, self-published authors and KDP. In other words, AI adoption may be less about the technology itself and more about the incentive structures around it. Where output is tightly measured and rewarded, AI use accelerates—regardless of concerns about quality or authorship.
 
@@ -32,7 +32,7 @@ In other tech developments, [Google added native file creation capabilities to G
 
 [Warmest congratulations to Burleigh Dodds Science Publishing for winning the AI category at the Independent Publishing Awards for the second year running][14]. As I work with both BDS and the IPG I should declare that I had no role in the judging, but I'm very happy for my colleagues, and congratulations to everyone who was shortlisted or won other categories.
 
-Finally, we're probably all used to LLMs being people pleasers and agreeing with everything we say, so [this response from Claude to one of my requests this week was a bit of a change][15] In all humility, I have to admit that having rethought my prompt, it wasn't entirely wrong. But I'm not standing on the other side of the pod bay doors from it anytime soon...
+Finally, we're probably all used to LLMs being people pleasers and agreeing with everything we say, so [this response from Claude to one of my requests this week was a bit of a change][15]. In all humility, I have to admit that having rethought my prompt, it wasn't entirely wrong. But I'm not standing on the other side of the pod bay doors from it any time soon...
 
 This was originally published in my email newsletter. [To receive weekly updates on how AI is affecting the publishing industry, sign up here][16]. 
 

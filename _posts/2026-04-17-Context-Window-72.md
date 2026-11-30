@@ -6,7 +6,7 @@ tags: ["Artificial Intelligence", Newsletter, Publishing]
 ---
 A slightly shorter newsletter than last time as it's been a particularly busy week: several days of travel, and submitting the manuscript of my book to my publisher. More on that soon, but first, some perspectives on AI impact.
 
-AI provokes strong reactions: many individual publishers I speak to, and some organisations, raise serious concerns about its environmental, social and economic impact. [But research published this week goes further: nearly thirty percent of workers surveyed admitted to sabotaging their company's AI strategy—refusing to use tools, ignoring policy, even deliberately uploading company documents to insecure AI models][1].
+AI provokes strong reactions: many individual publishers I speak to, and some organisations, raise serious concerns about its environmental, social and economic impact. [But research published this week goes further: nearly thirty per cent of workers surveyed admitted to sabotaging their company's AI strategy—refusing to use tools, ignoring policy, even deliberately uploading company documents to insecure AI models][1].
 
 This resistance to AI is particularly concentrated among Gen Z and younger employees, motivated in large part by fear of the impact of AI on jobs. [Interestingly, that generational perspective was brought up separately this week by Abrams CEO Mary McAveney in comments at Bologna Book Fair][2].
 
@@ -16,13 +16,13 @@ For context on AI's impacts, [Stanford's Institute for Human-Centered AI release
 
 One area where the impact of AI is very measurable: new software, driven by vibe coding of applications using AI coding tools. [The Information reported that Apple's App Store saw a 30% increase in new apps for 2025 versus the previous year; quarterly numbers were even higher, with the first quarter of 2026 up 86% compared to Q1/25][4].
 
-The Creative Industries Policy and Evidence Centre has a couple of upcoming webinars that look very relevant to publishers thinking about AI impacts: on 7 May, [they are presenting research from a study of more than 400 authors in Australia on AI and the economics of creativity][5], and on 18 June, [researchers will present an economic study on how AI effects quality and quantity of new book releases][6]. I'll be attending both and will write about them in subsequent weeks.
+The Creative Industries Policy and Evidence Centre has a couple of upcoming webinars that look very relevant to publishers thinking about AI impacts: on 7 May, [they are presenting research from a study of more than 400 authors in Australia on AI and the economics of creativity][5], and on 18 June, [researchers will present an economic study on how AI affects quality and quantity of new book releases][6]. I'll be attending both and will write about them in subsequent weeks.
 
 The publishing industry and the media are still grappling with issues of authenticity in the wake of the Mia Ballard affair. [Having broken that story, the New York Times ran a piece describing "panic and paranoia," and highlighting the potential inaccuracy of AI detection software][7], though without reckoning with the role of similar tools in its original reporting.
 
-[More interesting, I thought, was Maris Kriezman's piece for Literary Hub relating this to time and resourcing challenges that editors face: "Giving editors more time and space to... edit, is not a definitive solution to the AI problem, but it's a good start."][8]
+[More interesting, I thought, was Maris Kreizman's piece for Literary Hub relating this to time and resourcing challenges that editors face: "Giving editors more time and space to... edit, is not a definitive solution to the AI problem, but it's a good start."][8]
 
-The Financial Times launched its 2026 Business Book of the Year award with [an interesting round-up of how business book authors and publishers are evolving their products, or as the piece calls it, "the weird, AI-fuelled future of the book "][9]: well worth a read, as there are useful signals about products, value propositions and reader relationships that are applicable outside business publishing.
+The Financial Times launched its 2026 Business Book of the Year award with [an interesting round-up of how business book authors and publishers are evolving their products, or as the piece calls it, "the weird, AI-fuelled future of the book"][9]: well worth a read, as there are useful signals about products, value propositions and reader relationships that are applicable outside business publishing.
 
 [Google finally caught up with its major competitors with the release of a macOS desktop app for Gemini][10]—potentially useful for the many publishers running Apple hardware, though unlike the Claude and ChatGPT desktop apps, it is chat only and has no ability to run agentic workflows locally.
 

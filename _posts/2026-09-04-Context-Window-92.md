@@ -4,7 +4,7 @@ title: Context Window 92
 category: newsletter
 tags: ["Artificial Intelligence", Newsletter, Publishing]
 ---
-The themes of this week's newsletter are copyright and money: the Department of Justice weighed in behind OpenAI in its copyright litigation with the New York Times, and a similar interpretation of Fair Use sits behind a new academic initiative. Meanwhile, OpenAI announced a billion dollar revenue line, and Google introduced a new commercial channel for publishers.
+The themes of this week's newsletter are copyright and money: the Department of Justice weighed in behind OpenAI in its copyright litigation with the New York Times, and a similar interpretation of Fair Use sits behind a new academic initiative. Meanwhile, OpenAI announced a billion-dollar revenue line, and Google introduced a new commercial channel for publishers.
 
 The US Department of Justice [filed a statement in support of OpenAI in the copyright infringement litigation brought by The New York Times against the AI platform][1], arguing that training on written works is Fair Use, "exceedingly transformative", and that restricting it would "give a competitive advantage to foreign adversaries who are not so encumbered".
 
@@ -26,7 +26,7 @@ We've all got used to reading about Pangram AI detection results over a long sea
 
 Thanks to [Alex Jeffries][11] for sharing [MIT's new report on AI in teaching, learning and research][12], which will be of interest to academic and educational readers in particular. Pace Pangram, it argues against reliance on AI detectors for practical and cultural reasons, highlighting the impact of false positives on, for example, neurodivergent students, and the possibility of creating an adversarial culture (lessons that apply to the publisher/author conversation). Longer term, if this report is right, we're going to see a significant level of churn as curricula are adapted for AI learning and assessment, and that will create a content opportunity for publishers.
 
-An interesting piece of data from Benedict Evans to contextualise the sustainability arguments around AI use. [Annual US data centre water use: 17.4 billion gallons. That seems astronomically high until put in context of total US water usage: 102 trillion gallons][13]. Data centres are less than a fiftieth of one percent of the total—and that covers the servers behind your Netflix binge or social media, not just the AI use you might be worried about.
+An interesting piece of data from Benedict Evans to contextualise the sustainability arguments around AI use. [Annual US data centre water use: 17.4 billion gallons. That seems astronomically high until put in context of total US water usage: 102 trillion gallons][13]. Data centres are less than a fiftieth of one per cent of the total—and that covers the servers behind your Netflix binge or social media, not just the AI use you might be worried about.
 
 Finally, not really a publishing thing but thanks to [Tom Abba][14] for sharing a very cool use of AI: [Claude Fable solved a cipher in 44 minutes that had previously been unsolved for nearly 400 years][15]. The conclusion is very relevant to anyone using AI, even if you're not interested in cryptography:
 

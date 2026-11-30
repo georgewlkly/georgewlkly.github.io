@@ -10,7 +10,7 @@ This edition covers Google's new AI video tool for Workspace customers, a US fed
 
 [A Federal judge in New York dismissed litigation brought by two media companies against OpenAI, finding that the plaintiffs had not been able to demonstrate that ChatGPT's use of their content had caused them harm][4]. This is significant because US courts use impact on the value of the copyrighted work as one of the factors to determine whether a Fair Use copyright exception applies. This may be a bellwether for wider litigation outcomes. Certainly, anyone thinking about longer term AI and IP strategy should be considering what a Fair Use scenario looks like.
 
-​[53% of respondents to PW's annual Jobs Report said their company was using AI, up from 23% the prior year][5]. Many respondents expressed negative views about AI. The report quoted extensively from those views, without any acknowledgement of productivity or other benefits.
+[53% of respondents to PW's annual Jobs Report said their company was using AI, up from 23% the prior year][5]. Many respondents expressed negative views about AI. The report quoted extensively from those views, without any acknowledgement of productivity or other benefits.
 
 In my work around AI, I've tried to take a balanced view of the issues, so let me highlight a different point of view on impact: [my friend Matt Webb wrote this week about the twentieth anniversary of launching the BBC's first podcast, In Our Time][6]. As a personal project, Matt built a companion website for the podcast using AI to assist with scraping and categorising two decades of structured data:
 

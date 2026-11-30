@@ -4,7 +4,7 @@ title: Context Window 41
 category: newsletter
 tags: ["Artificial Intelligence", Newsletter, Publishing]
 ---
-AI is changing how people produce, discover and evaluate content. This week's stories show how fast those shifts are happening. From Amazon's AI shopping assistant to Grammarly's reimagining of student writer, publishers face questions about visibility, value and voice.
+AI is changing how people produce, discover and evaluate content. This week's stories show how fast those shifts are happening. From Amazon's AI shopping assistant to Grammarly's reimagining of student writing, publishers face questions about visibility, value and voice.
 
 This week, Amazon announced [the rollout of its Rufus AI shopping assistant in the UK](https://www.aboutamazon.co.uk/news/retail/amazon-rufus-launch-uk-generative-ai-shopping-assistant). US shoppers have had it for a while, and international availability may vary. This strikes me as a more consequential short-term development for most publishers than the incremental arms race between the big LLMs.
 

@@ -28,21 +28,21 @@ Another takeaway from the conference was news organisations using AI tools to an
 
 [I'm not sure I can write anything that hasn't already been said about the now-infamous New York Times piece about the romance author producing hundreds of books a year using LLMs][12].
 
-For an alternative lens on the same subject, [a new working paper from the National Bureau of Economic Research suggests that the number of new books published increased by a factor of three between 2022-25, the same period as the initial diffusion of generative AI, but that among the top books in a given category, quality (as measured by user ratings) increased too][13].
+For an alternative lens on the same subject, [a new working paper from the National Bureau of Economic Research suggests that the number of new books published increased by a factor of three between 2022 and 2025, the same period as the initial diffusion of generative AI, but that among the top books in a given category, quality (as measured by user ratings) increased too][13].
 
 Last week I wrote about Microsoft's new Publisher Content Marketplace: [this week, Amazon joined the party with plans for its own data exchange][14]. This poses some interesting issues. Will Amazon's existing publisher relationships make this better suited to book and journal publishers than Microsoft's online and news-focused efforts? And building a successful multi-sided market with multiple buyers and sellers generally requires subsidising one side of the market to prime the pump—so early traction may not prove durable.
 
-The UK government is obliged by law to publish an economic impact assessment of the options set out in its consultation on AI and copyright. [UK readers in the creative industries have until 22 February to respond to a survey being carried out by Alma Economics on behalf of the Department of Culture, Media and Sport to inform this assessment][15]. Please make sure publishers' voices are heard.
+The UK government is obliged by law to publish an economic impact assessment of the options set out in its consultation on AI and copyright. [UK readers in the creative industries have until 22 February to respond to a survey being carried out by Alma Economics on behalf of the Department for Culture, Media and Sport to inform this assessment][15]. Please make sure publishers' voices are heard.
 
 Speaking of economic impacts, with many creative people worried about the effect of AI on their livelihoods, [it is interesting to note that on the other side of the Irish Sea, the government is introducing a basic income scheme for the arts, after a cost-benefit analysis of a pilot indicated that it generated more than it cost][16].
 
-Finally, more publishing than AI, but [Bristol University Press & Polity Press (where I serve on the business advisory board) is advertising for a successor to CEO Alison Shaw, who founded the publisher in 1995][17]. It's a great opportunity for a scholarly publisher to shape a leading university press and work with a fantastic team.
+Finally, more publishing than AI, but [Bristol University Press & Policy Press (where I serve on the business advisory board) is advertising for a successor to CEO Alison Shaw, who founded the publisher in 1995][17]. It's a great opportunity for a scholarly publisher to shape a leading university press and work with a fantastic team.
 
 This was originally published in my email newsletter. [To receive weekly updates on how AI is affecting the publishing industry, sign up here][18]. 
 
 [1]:	https://www.georgewalkley.com/IPG-Spring-Conference-2026/
-[2]:	http://www.thedrum.com/opinion/mark-ritson-the-great-stay-and-the-quiet-collapse-of-the-marketing-job-market
-[3]:	http://www.thedrum.com/opinion/mark-ritson-the-great-stay-and-the-quiet-collapse-of-the-marketing-job-market
+[2]:	https://www.thedrum.com/opinion/mark-ritson-the-great-stay-and-the-quiet-collapse-of-the-marketing-job-market
+[3]:	https://www.thedrum.com/opinion/mark-ritson-the-great-stay-and-the-quiet-collapse-of-the-marketing-job-market
 [4]:	https://hbr.org/2026/02/ai-doesnt-reduce-work-it-intensifies-it
 [5]:	https://bsky.app/profile/georgewalkley.com/post/3mejkgynnhc2e
 [6]:	https://ai-and-me.innovationideas.co.uk/

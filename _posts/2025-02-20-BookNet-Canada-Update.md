@@ -13,4 +13,4 @@ Interestingly, the discussion also touched on the impact of AI on employment. Th
 
 Ultimately, the shift in audience questions from broad theoretical concerns to practical implementation challenges signals an important moment for the industry. AI in publishing is no longer a speculative future: it’s happening now. The key for publishers will be to engage thoughtfully, ensuring they balance innovation with ethical responsibility, transparency, and a clear-eyed view of the risks and rewards. I’m grateful to BookNet Canada for the opportunity to revisit this topic and discuss these evolving issues with Canadian publishers. 
 
-&#8212; <a href="/downloads/BNC_20_Feb_2025.pdf"><i class="fa-solid fa-file-pdf"></i> Download slides</a>
+&#8212; <a href="/downloads/BNC_20_Feb_2025.pdf">Download slides</a>

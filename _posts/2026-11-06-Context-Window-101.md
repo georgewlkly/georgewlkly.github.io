@@ -12,7 +12,7 @@ For larger organisations, [HBR unpicks the policy implications across six key ar
 
 With significant political attention on big tech and its links with the administration—one Democratic lawmaker stated memorably that ["we're going to need to plant new forests for all of the subpoenas we'll be printing"](https://www.washingtonpost.com/technology/2026/11/06/after-courting-trump-corporate-america-faces-democratic-reckoning/)—one unsurprising development was that [Meta read the room and chose election day to announce that its forthcoming terms of service change, which publishers argued would have allowed it to scrape customers' websites for AI training, is now paused indefinitely](https://www.404media.co/meta-generative-ai-commercial-terms-on-pause/).
 
-Longer term, I wonder if increased congressional scrutiny means that the willingness of AI companies to settle litigation and licence content may increase.
+Longer term, I wonder if increased congressional scrutiny means that the willingness of AI companies to settle litigation and license content may increase.
 
 Meta is not the only tech company to trim its sails to the changing political winds. On a more practical note, [Anthropic, OpenAI, Google and Microsoft are supporting an update to the robots.txt protocol for website owners to express preferences on web crawling for AI training](https://www.niemanlab.org/2026/11/anthropic-openai-google-and-microsoft-will-make-it-easier-for-publishers-to-opt-out-of-being-scraped/).
 

@@ -25,8 +25,8 @@ For smaller publishers or individual creators looking to have more control over 
 I'm a huge fan of email as a core marketing channel and with this development, a newsletter platform is no longer just a CMS and mailing tool. It may determine what data and leverage a creator has over AI access.
 
 [The Book Industry Study Group and BookNet Canada have launched their 2026 AI in the Book Industry Survey, open to anyone working in the North American book trade](https://www.bisg.org/news/bisg-and-booknet-canada-launch-the-2026-ai-in-the-book-industry-survey). Similarly, on the other side of the water, the Independent Publishers Guild is running a survey of its members in partnership with Oxford Brookes (the link is on your last IPG member bulletin).
-​
-​[Getty announced a multi-year agreement with OpenAI, which will see licensed images appearing in ChatGPT search and outputs](https://newsroom.gettyimages.com/en/getty-images/getty-images-announces-display-partnership-with-openai)&#8212;though important to stress that this is about discovery, not model training.
+
+[Getty announced a multi-year agreement with OpenAI, which will see licensed images appearing in ChatGPT search and outputs](https://newsroom.gettyimages.com/en/getty-images/getty-images-announces-display-partnership-with-openai)&#8212;though important to stress that this is about discovery, not model training.
 
 Also on licensing and monetisation, [congratulations to Publishers' Licensing Services, which announced that over 250 publishers have now signed up to its new collective AI licence](https://www.pls.org.uk/news-events-policy/news/over-250-publishers-opt-in-to-collective-ai-licensing-ahead-of-industry-conference-addressing-ai-copyright/). I'll be at the PLS Conference next week and will write up any AI-related reflections for the next newsletter.
 

@@ -4,7 +4,7 @@ title: Context Window 91
 category: newsletter
 tags: ["Artificial Intelligence", Newsletter, Publishing]
 ---
-This week's AI news include developments in Hollywood, the news media, and professional publishing—all of which pose questions for publishing as a whole—alongside practical new features from OpenAI, Google and Adobe that would be useful to a broad range of publishers.
+This week's AI news includes developments in Hollywood, the news media, and professional publishing—all of which pose questions for publishing as a whole—alongside practical new features from OpenAI, Google and Adobe that would be useful to a broad range of publishers.
 
 [There is a fascinating account in The Ankler of secret discussions in Hollywood to reach an industry consensus on AI, though the first conclusion to emerge from the process, "Hollywood needs to stop treating all AI as the same thing", seems less than revelatory](https://theankler.com/first-look-hollywoods-secret-ai-talks-go-public-heres-the-plan/). On the one hand, I'd like to see similar consensus-building in publishing. However, trade publishing in particular [has an unhappy track record for informal collaboration](https://www.justice.gov/archives/opa/pr/justice-department-reaches-settlement-three-largest-book-publishers-and-continues-litigate), and this kind of exercise naturally favours the largest players—it couldn't be representative of hundreds of thousands of independent publishers and millions of authors.
 

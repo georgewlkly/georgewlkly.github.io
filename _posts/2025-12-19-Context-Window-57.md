@@ -6,7 +6,7 @@ tags: ["Artificial Intelligence", Newsletter, Publishing]
 ---
 Publishing seems to have been slowing down for the holidays for the last couple of weeks, and while AI isn't on quite the same trajectory, there are fewer notable developments this week. I hope that you have a good festive break if you're taking one—I will be, so there will be no newsletter next week. Normal service resumes in January.
 
-​Ten weeks ago I wrote about Amazon's Ask This Book and Story So Far features for Kindle, and the implications of training on publisher content. Where one tech platform goes, others follow: Google is following suit with a [Gemini integration in the Google Play Books and Audiobooks app][1]. This kind of integrated AI feels like it will be table stakes for reading systems in 2026. The bigger question for authors and publishers is the training and access model.
+Ten weeks ago I wrote about Amazon's Ask This Book and Story So Far features for Kindle, and the implications of training on publisher content. Where one tech platform goes, others follow: Google is following suit with a [Gemini integration in the Google Play Books and Audiobooks app][1]. This kind of integrated AI feels like it will be table stakes for reading systems in 2026. The bigger question for authors and publishers is the training and access model.
 
 OpenAI has upgraded its image generation models, perhaps in response to the success of Google's Nano Banana Pro. The updated model is significantly better in many respects—in particular, it's less prone to incorrect text in images, though [it's interesting that the release notes highlight areas where the model has got worse][2]. It's hard to imagine OpenAI shipping that if they weren't under such competitive pressure from Google.
 

@@ -14,7 +14,7 @@ Written by a former McKinsey consultant, [John Horn's *Inside the Competitor's M
 
 Juxtaposed with a book by a consultant, [Mariana Mazzucato and Rosie Collington's *The Big Con*](https://marianamazzucato.com/books/the-big-con/) is a critical challenge on the role of the consulting industry in society. 
 
-[Rory Stewart's *Politics on the Edge*](https://www.penguin.co.uk/books/442034/politics-on-the-edge-by-stewart-rory/9781529922868) is a similarly critical view of our political system from a writer whose podcast has been a mainstay of my media diet this year (why yes, I am a middle aged centrist dad 😉). 
+[Rory Stewart's *Politics on the Edge*](https://www.penguin.co.uk/books/442034/politics-on-the-edge-by-stewart-rory/9781529922868) is a similarly critical view of our political system from a writer whose podcast has been a mainstay of my media diet this year (why yes, I am a middle-aged centrist dad 😉). 
 
 AI has been one of the big themes of my consulting work this year and while my focus has been on tactical uses, the questions posed by [Mustafa Suleyman's book *The Coming Wave* (co-written by my friend Michael Bhaskar)](https://the-coming-wave.com) have been in my mind since I read it. 
 

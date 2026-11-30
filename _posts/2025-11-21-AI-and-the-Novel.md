@@ -5,7 +5,7 @@ category: post
 tags: ["Artificial Intelligence", Publishing]
 description: "A critical look at the Minderoo Centre's report on AI and the novel: why the research captures important attitudes but the headlines overstate what a convenience sample can tell us."
 ---
-[There's an interesting new report out from the Minderoo Centre for Technology and Democracy at Cambridge University on the impact of AI on the novel, authored by Dr Clementine Collett](https://www.mctd.ac.uk/impact-of-generative-ai-on-the-novel/). There's much that I completely agree with and that accords with my experience of working with book trade on AI. But I have some constructive thoughts about the framing/communication.
+[There's an interesting new report out from the Minderoo Centre for Technology and Democracy at Cambridge University on the impact of AI on the novel, authored by Dr Clementine Collett](https://www.mctd.ac.uk/impact-of-generative-ai-on-the-novel/). There's much that I completely agree with and that accords with my experience of working with the book trade on AI. But I have some constructive thoughts about the framing/communication.
 
 The report is a mixed methods study combining focus groups, a survey, case studies, interviews and a forum. That's a great approach for exploratory and descriptive research, but it's potentially less suitable for population-level inference. The methodology section of the report doesn't give any detail on recruitment and sampling. Dr Collett was very responsive to a question and confirmed that recruitment included robust steps to confirm the validity of responses. But the survey data comes from a convenience sample of 258 novelists.
 

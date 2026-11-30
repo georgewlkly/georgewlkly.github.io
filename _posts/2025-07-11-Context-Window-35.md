@@ -12,7 +12,7 @@ The always-excellent [Storythings][1] newsletter linked to [this media trends pr
 
 We've become used to litigation against AI companies on copyright grounds, but a new legal fight opened with [a group of independent online publishers filing an antitrust complaint against Google's AI Overviews][4]. Incidentally, the Independent Publishing Alliance, which filed the complaint, is not connected to the similarly named Independent Publishers Guild in the books and journals space.
 
-To underscore the significance of the complaint, [new research showed that the proportion of news searches that don't result in a click through to a publisher site grew from 56% to 69% in a year][5]: in simple terms, consumers are searching for a topic, reading the AI summary in Google and going no further.
+To underscore the significance of the complaint, [new research showed that the proportion of news searches that don't result in a click-through to a publisher site grew from 56% to 69% in a year][5]: in simple terms, consumers are searching for a topic, reading the AI summary in Google and going no further.
 
 [OpenAI announced a partnership with Anthropic, Microsoft and two of the largest teaching unions in America which will deliver AI training to 400,000 teachers][6]. Skills development is a huge opportunity for educational publishers and arguably one which shouldn't be left to the AI platforms themselves.
 

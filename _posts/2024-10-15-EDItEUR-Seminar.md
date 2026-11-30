@@ -9,4 +9,4 @@ Thanks to Graham Bell from EDItEUR for inviting me to speak at [the 45th Interna
 
 Unfortunately I had started to lose my voice overnight, and despite a microphone the delivery was a struggle, but I am glad to have done it. The seminar brings together an interesting mix of participants from around the world, and it was great to connect with delegates from the US, Germany and Italy ahead of Frankfurt Book Fair.
 
-&#8212; <a href="/downloads/EDItEUR_15_Oct_2024.pdf"><i class="fa-solid fa-file-pdf"></i> Download slides</a>
+&#8212; <a href="/downloads/EDItEUR_15_Oct_2024.pdf">Download slides</a>

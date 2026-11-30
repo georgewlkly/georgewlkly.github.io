@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Twenty Minute Prototyping
+title: Twenty-Minute Prototyping
 category: post
 tags: ["Artificial Intelligence", Games, Strategy]
 description: "What happens when a non-developer builds a playable text adventure and a new blog layout using Claude Code? A reflection on AI as a prototyping tool for those who sit across strategy and execution."
@@ -13,7 +13,7 @@ This wasn't an optimal process: I was using a simple prompt in line with Mollick
 
 Let’s assume you’re not a middle-aged nerd: what is the wider relevance of this? Well, my immediate impression was: if something like this can be delivered with a casual, twenty-minute commitment of time, what could be done with a more deliberate process over twenty hours or twenty days?
 
-The next day, I tried using Claude Code for a simpler and more applied set of tasks: building a two-column layout for blog pages on this website, creating category and date-based archives, and creating a new include file for sidebar content. As my site is built in Jekyll and hosted through Github Pages, this was an ideal use case. Here, I was much more successful. Unlike the game, this would have been within my competence to figure out manually, but it was too big a job to prioritise, and too small a task to outsource to someone more competent. Each of the elements was better defined and more clearly prompted than the game. I stayed well within my usage limits. And with the exception of one lingering error around Liquid variables, all of the tasks that I delegated to Claude Code were delivered on the first time of asking.
+The next day, I tried using Claude Code for a simpler and more applied set of tasks: building a two-column layout for blog pages on this website, creating category and date-based archives, and creating a new include file for sidebar content. As my site is built in Jekyll and hosted through GitHub Pages, this was an ideal use case. Here, I was much more successful. Unlike the game, this would have been within my competence to figure out manually, but it was too big a job to prioritise, and too small a task to outsource to someone more competent. Each of the elements was better defined and more clearly prompted than the game. I stayed well within my usage limits. And with the exception of one lingering error around Liquid variables, all of the tasks that I delegated to Claude Code were delivered on the first time of asking.
 
 There was a moment doing this where AI genuinely felt like a productivity superpower: at the same time, I had a ChatGPT Deep Research query running, Claude Code was writing code to a GitHub branch, and I was fully engaged in a conversation with a client, just checking back on the (very good) results when I was done. I didn’t feel I was context-switching in the traditional sense. The cognitive load stayed consistent because the work stayed at the same level: strategic direction, not tactical execution. And the impact was being able to do three very different tasks in parallel, not series.
 

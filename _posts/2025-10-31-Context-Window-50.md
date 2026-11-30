@@ -7,9 +7,9 @@ tags: ["Artificial Intelligence", Newsletter, Publishing]
 Greetings from New York City, where I've been on a working vacation for the last week. It's my first time back since Covid, and besides the inevitable changes to the city (I could date the last fifteen years of photos by the maturity of the foliage on the High Line) the thing that's struck me is the ubiquity of technology. Every billboard in Midtown is for an enterprise AI tool, and while this was primarily family time, I had some good conversations with publishers about their use of AI.
 
 [The flawed MIT/Project Nanda study claiming 95% of AI pilots fail][1] continues to get a lot of airtime, including from senior publishing leaders at Frankfurt. So it was interesting to read a counterpoint in [a large-scale Wharton School study released this week][2]: 75% of companies saw positive ROI with only 5% reporting negative results, 82% of business leaders used generative AI weekly and 88% intend to increase spending.
-​
-[Another new study focused specifically on the marketing industry, based on responses from over 600 creative professionals][3]. I liked this one because its conclusion are immediately useful reminders for publishers:
-​
+
+[Another new study focused specifically on the marketing industry, based on responses from over 600 creative professionals][3]. I liked this one because its conclusions are immediately useful reminders for publishers:
+
 1. There's no single optimal AI model: it depends on task, culture and context.
 2. Unmediated AI delivers average ideas (but sometimes the average is what we're looking for).
 3. AI is good at volume, humans are good at selection.

@@ -4,7 +4,7 @@ title: Context Window 99
 category: newsletter
 tags: ["Artificial Intelligence", Newsletter, Publishing]
 ---
-Ninety-nine weeks of doing this, more or less continuously. Forty five days to publication, and the first finished copies of my book arrived from the publisher this week. [You can get a preview of it here][1] (likes and shares appreciated). 
+Ninety-nine weeks of doing this, more or less continuously. Forty-five days to publication, and the first finished copies of my book arrived from the publisher this week. [You can get a preview of it here][1] (likes and shares appreciated). 
 
 [Amazon announced two new AI devices this week][2]: a wearable bracelet and a card-sized attachment for your smartphone that can record voice notes and conversations, both produced by [Bee, the startup Amazon acquired last summer][3]. The raw audio that's captured is not retained, but is turned into notes within the Bee platform. This isn't a new category, of course: Bee has existing competitors for both form factors. But few of them have Amazon's marketing might, and that does increase the likelihood you're going to experience these products, directly or indirectly when someone else brings them into your meeting.
 
@@ -22,7 +22,7 @@ The difference in approach between Amazon and Walmart is a tale as old as tech: 
 
 Joining Muse and Dots on the bandwagon, [Anthropic has announced its own personal agent, Claude Duet, apparently built "for professionals and small business owners with more on their plates than they can track."][12] I feel seen.
 
-[The Society of Authors is withdrawing from the Charter of Ethical AI Use in the Creative Industries a week after introducing and championing it][13]. As an SoA member, it gives me no pleasure to observe that this has been a textbook piece of miscommunication: an apparent absence of consultation, [no pitch-rolling][14], a badly worded charter and a reactive response to what should have been anticipated. One author, sensing victory, responded bluntly: ["publishers need to be made afraid of this level of anger too"][15], but I thought Nick Harkaway's assessment was on the money: [how many writers, or associated organisations, would be willing to strike over this issue.][16] What other levers do they have?
+[The Society of Authors is withdrawing from the Charter of Ethical AI Use in the Creative Industries a week after introducing and championing it][13]. As an SoA member, it gives me no pleasure to observe that this has been a textbook piece of miscommunication: an apparent absence of consultation, [no pitch-rolling][14], a badly worded charter and a reactive response to what should have been anticipated. One author, sensing victory, responded bluntly: ["publishers need to be made afraid of this level of anger too"][15], but I thought Nick Harkaway's assessment was on the money: [how many writers, or associated organisations, would be willing to strike over this issue?][16] What other levers do they have?
 
 Last week I wrote about Meta's new commercial terms, due to take effect a week from today. Publisher groups in the [United States][17], [Europe and the UK][18] are calling on Meta to suspend the terms, and the issue has already attracted regulatory attention. It's going to be fascinating to see whether Meta swerves away from the oncoming headlights, or calculates it can drive straight over them.
 

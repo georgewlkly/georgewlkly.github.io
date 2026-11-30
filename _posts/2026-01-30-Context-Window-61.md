@@ -26,7 +26,7 @@ On the question of AI productivity, [I also really enjoyed Ethan Mollick's lates
 
 The Anthropic book scanning project emphasises that questions about how models have been trained are not going away. [The EU AI Act mandates that foundation model providers should disclose sources of training data, but the Commission is not actively enforcing it yet, and the failure of many platforms to comply is rightly frustrating rightsholder groups][12].
 
-For anyone trying to keep track of the various pending lawsuits over AI and copyright, [the Authors Alliance provides an annotated list, with some useful commentary and analysis][13]. They make particularly valuable points about the Bartz v. Anthropic: the proposed settlement doesn't seem to have impaired Anthropic's valuation or progress, and so settling may look like a pragmatic decision for other defendants, especially where class litigation is certified by courts.
+For anyone trying to keep track of the various pending lawsuits over AI and copyright, [the Authors Alliance provides an annotated list, with some useful commentary and analysis][13]. They make particularly valuable points about Bartz v. Anthropic: the proposed settlement doesn't seem to have impaired Anthropic's valuation or progress, and so settling may look like a pragmatic decision for other defendants, especially where class litigation is certified by courts.
 
 This was originally published in my email newsletter. [To receive weekly updates on how AI is affecting the publishing industry, sign up here][14]. 
 

@@ -22,7 +22,7 @@ On the value of human writing, [the Authors Guild has expanded its Human Authore
 
 Congratulations to the UK Publishers Association on [the publication of its Content Superpower report][7], released ahead of the UK government's expected response on AI and copyright on 18 March. The PA report shows, among other things, that every major UK academic publisher is expected to be actively licensing content to AI this year. It comes as [campaigners raise alarm bells about the possible direction of that government response][8].
 
-On the other side of the Atlantic, an update in the long-running legal arguments between AI developer Stephen Thaler and the US Copyright Office over the copyright status of AI-generated artwork: [the Supreme Court declined to hear an appeal from Thaler to lower-court judgements against him][9]. Mr Thaler is now 0 for 2 at Supreme Court litigation, [having earlier lost in the UK][10].
+On the other side of the Atlantic, an update in the long-running legal arguments between AI developer Stephen Thaler and the US Copyright Office over the copyright status of AI-generated artwork: [the Supreme Court declined to hear an appeal from Thaler to lower-court judgments against him][9]. Mr Thaler is now 0 for 2 at Supreme Court litigation, [having earlier lost in the UK][10].
 
 Andrew Savikas has a great piece which highlights why it's worth reading past the headlines in AI coverage: [a new study showed that AI users scored lower than non-AI users on a quiz measuring their learning on a task—but the results were more nuanced][11]. Patterns like delegating fully to AI or iterative development led to poorer results. But the group that used AI for conceptual enquiry—asking questions, not going straight to answers—scored highest.
 

@@ -6,7 +6,7 @@ tags: ["Artificial Intelligence", Newsletter, Publishing]
 --- 
 A slightly shorter—and later—newsletter than normal, as I've been on the road this week (six webinars and courses in four days—welcome to new subscribers from those events). I started the week needing a productivity boost, and Google provided one...
 
-[Google is rolling out its Workspace Studio agent builder to business customers][1]. It allows users to create AI agents that work with Google Mail, Calendar and Documents by describing a desired output to Gemini, or by tweaking one of the existing templates. For example, I built a reporting workflow to send out regular emails when a new file is saved to a folder in Google Drive—a couple of hours of monthly time-saving for a twenty-minute investment of time 
+[Google is rolling out its Workspace Studio agent builder to business customers][1]. It allows users to create AI agents that work with Google Mail, Calendar and Documents by describing a desired output to Gemini, or by tweaking one of the existing templates. For example, I built a reporting workflow to send out regular emails when a new file is saved to a folder in Google Drive—a couple of hours of monthly time-saving for a twenty-minute investment of time.
 
 If you use Google services, [experimenting with this is a must-do][2]. (There is [also a Copilot equivalent if you are a Microsoft shop][3]).
 
@@ -20,7 +20,7 @@ Thanks to [Matt Locke at Storythings][5] for sharing [this excellent taxonomy of
 
 [Elsevier has launched a new AI search tool, LeapSpace, in partnership with other large academic publishers including Emerald, Sage, IOP and the New England Journal of Medicine][9]. There's a strong emphasis on citations and trust, and the cross-publisher approach is interesting—though some have already criticised it as a walled garden.
 
-[John Wiley announced the release of two new tools for discovery and accessibility of scholarly content: a summarisation tool and an AI companion which allows researchers to query content][10]. This companion use case is becoming table stakes for reading system developers across academic and trade—the consumer equivalent is Kindle's Ask this Book. How much control authors and publishers get within third-party reading systems is a key question.
+[John Wiley announced the release of two new tools for discovery and accessibility of scholarly content: a summarisation tool and an AI companion which allows researchers to query content][10]. This companion use case is becoming table stakes for reading system developers across academic and trade—the consumer equivalent is Kindle's Ask This Book. How much control authors and publishers get within third-party reading systems is a key question.
 
 I recently did some work for the children's publisher B Small reviewing the content of their forthcoming book [How to Understand and Apply AI, which is now available for pre-order][11]. The team at B Small has done a fantastic job: explaining technical concepts to a bright 8–10-year-old in a balanced and accessible way is a pretty good stress test for one's thinking. I feel very proud to have played a small part in the book, and if you have a little person in your life, it would be a great introduction to the topic.
 
