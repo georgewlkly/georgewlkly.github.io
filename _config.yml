@@ -111,18 +111,17 @@ book:
   url: /books/the-intelligence-multiplier/
   cover: /images/intelligence-multiplier.jpg
   cover_alt: "Book cover for The Intelligence Multiplier, by George Walkley"
-  # Spec §6.1: flip to out-now in December 2026 and the kicker changes with it.
-  kicker_state: new-book
+  kicker_state: out-now
   kickers:
     new-book: New book · December 2026 · Practical Inspiration Publishing / Penguin Random House Audio
-    out-now: Out now · Practical Inspiration Publishing
+    out-now: Out now · Practical Inspiration Publishing / Penguin Random House Audio
   # PROPOSED pitch, condensed from the book page's own copy to the one-to-two
   # lines spec §6.1 asks for.
   pitch: >-
     A practical, grounded framework for using AI where it genuinely helps strategy&#8212;in
     research, analysis and option generation&#8212;while keeping human judgement
     where it belongs.
-  cta: Pre-order →
+  cta: Buy the book →
 
 # PROPOSED one-liners, drawn from each landing page's existing copy (spec §6.1
 # asks for one line each but does not supply them).

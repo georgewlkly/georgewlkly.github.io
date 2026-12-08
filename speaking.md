@@ -13,7 +13,7 @@ My core topics sit at the intersection of AI, strategy and the future of knowled
 
 **AI and the future of publishing.** How generative AI is reshaping how content is created, discovered, valued and monetised&#8212;and what publishers, authors and media companies should do about it. This is the subject I'm most frequently asked to speak on, and I tailor it to the audience, whether that's trade publishers, academic and scholarly publishers, or authors and literary agents.
 
-**AI strategy for leaders.** How senior leaders should think about AI&#8212;not as a technology project, but as a strategic question about judgement, decision-making and competitive advantage. This talk draws on the frameworks in my forthcoming book and is aimed at any leadership audience, not just publishing.
+**AI strategy for leaders.** How senior leaders should think about AI&#8212;not as a technology project, but as a strategic question about judgement, decision-making and competitive advantage. This talk draws on the frameworks in my book, [*The Intelligence Multiplier*](/books/the-intelligence-multiplier/), and is aimed at any leadership audience, not just publishing.
 
 **Scenario planning and strategic uncertainty.** How to make good decisions when you can't predict the future. I use practical scenario planning methods, adapted for organisations navigating technology disruption.
 

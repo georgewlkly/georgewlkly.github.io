@@ -7,7 +7,7 @@ description: "Details of AI and publishing expert George Walkley's first book, T
 body_class: gw
 full_width: true
 # Direct-sales checkout link. Swap this one value for the real Stripe payment
-# link when it exists — it feeds the "Pre-order the paperback" button in
+# link when it exists — it feeds the "Buy the paperback" button in
 # _layouts/book.html. Nothing else needs to change.
 stripe_payment_link: "https://buy.stripe.com/fZu5kFbv0a96eBLcdjew800"
 redirect_from:
